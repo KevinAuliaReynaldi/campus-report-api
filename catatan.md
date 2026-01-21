@@ -1,0 +1,3 @@
+"memakai metode caching menggunaka rate-limite buat api ada limit Ketika di pakai pada max-age 3600 di bagian production kodenya 7200 dokumentasi menggunakan swagger buat dashboard dibagian website pada blade phpnya pakai metode raw sql biar sql cepat dan rapi batasin pengambilan data minimal 10 per request "
+
+"menggunakan metode indexing pada data yang ingin dicari misalnya data mahasiswa dan report dari mahasiswa"
